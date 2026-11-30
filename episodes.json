@@ -1,102 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=tCY71_jQp24",
-    "duration_seconds": 911,
-    "episode_number": 143,
-    "filename": "audio_files/meet-kevin-20261029-tCY71_jQp24.mp3",
-    "guid": "meet-kevin-tCY71_jQp24",
-    "published_timestamp": 1793242732,
-    "source_id": "tCY71_jQp24",
-    "source_url": "https://www.youtube.com/watch?v=tCY71_jQp24",
-    "title": "It's OVER for these Home Buyers | The Housing Crash."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7j2C87An-SM",
-    "duration_seconds": 1495,
-    "episode_number": 144,
-    "filename": "audio_files/meet-kevin-20261029-7j2C87An-SM.mp3",
-    "guid": "meet-kevin-7j2C87An-SM",
-    "published_timestamp": 1793248444,
-    "source_id": "7j2C87An-SM",
-    "source_url": "https://www.youtube.com/watch?v=7j2C87An-SM",
-    "title": "HOLY AI Merger: Nvidia's AI Stocks Marvell & Lumentum MERGING"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=sP9bfi2Tbvg",
-    "duration_seconds": 1338,
-    "episode_number": 145,
-    "filename": "audio_files/meet-kevin-20261029-sP9bfi2Tbvg.mp3",
-    "guid": "meet-kevin-sP9bfi2Tbvg",
-    "published_timestamp": 1793286180,
-    "source_id": "sP9bfi2Tbvg",
-    "source_url": "https://www.youtube.com/watch?v=sP9bfi2Tbvg",
-    "title": "We need to Talk."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=pmqaaMHfcm8",
-    "duration_seconds": 685,
-    "episode_number": 146,
-    "filename": "audio_files/meet-kevin-20261029-pmqaaMHfcm8.mp3",
-    "guid": "meet-kevin-pmqaaMHfcm8",
-    "published_timestamp": 1793298160,
-    "source_id": "pmqaaMHfcm8",
-    "source_url": "https://www.youtube.com/watch?v=pmqaaMHfcm8",
-    "title": "Negative One Trillion Dollars."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=BMO6RQAFGhM",
-    "duration_seconds": 1545,
-    "episode_number": 147,
-    "filename": "audio_files/meet-kevin-20261030-BMO6RQAFGhM.mp3",
-    "guid": "meet-kevin-BMO6RQAFGhM",
-    "published_timestamp": 1793334470,
-    "source_id": "BMO6RQAFGhM",
-    "source_url": "https://www.youtube.com/watch?v=BMO6RQAFGhM",
-    "title": "The Binance Hack | Explained."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=SrueFYphB4Y",
-    "duration_seconds": 1585,
-    "episode_number": 148,
-    "filename": "audio_files/meet-kevin-20261030-SrueFYphB4Y.mp3",
-    "guid": "meet-kevin-SrueFYphB4Y",
-    "published_timestamp": 1793379108,
-    "source_id": "SrueFYphB4Y",
-    "source_url": "https://www.youtube.com/watch?v=SrueFYphB4Y",
-    "title": "The War is about to get REALLY BAD"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=jt9kvVqzo0M",
-    "duration_seconds": 1950,
-    "episode_number": 149,
-    "filename": "audio_files/meet-kevin-20261030-jt9kvVqzo0M.mp3",
-    "guid": "meet-kevin-jt9kvVqzo0M",
-    "published_timestamp": 1793392291,
-    "source_id": "jt9kvVqzo0M",
-    "source_url": "https://www.youtube.com/watch?v=jt9kvVqzo0M",
-    "title": "Anthropic JUST Crashed the Market: Explained."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=R6CTLeHIJBY",
-    "duration_seconds": 1562,
-    "episode_number": 150,
-    "filename": "audio_files/meet-kevin-20261031-R6CTLeHIJBY.mp3",
-    "guid": "meet-kevin-R6CTLeHIJBY",
-    "published_timestamp": 1793415049,
-    "source_id": "R6CTLeHIJBY",
-    "source_url": "https://www.youtube.com/watch?v=R6CTLeHIJBY",
-    "title": "They JUST Accidentally Revealed the Truth: The AI Bubble"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=5PPwXRkbNxM",
     "duration_seconds": 757,
     "episode_number": 151,
@@ -802,5 +706,53 @@
     "source_id": "DO-eWNkpcHs",
     "source_url": "https://www.youtube.com/watch?v=DO-eWNkpcHs",
     "title": "How to Survive the Coming Job Recession."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=AXiZXG365tI",
+    "duration_seconds": 1354,
+    "episode_number": 210,
+    "filename": "audio_files/meet-kevin-20261128-AXiZXG365tI.mp3",
+    "guid": "meet-kevin-AXiZXG365tI",
+    "published_timestamp": 1795828002,
+    "source_id": "AXiZXG365tI",
+    "source_url": "https://www.youtube.com/watch?v=AXiZXG365tI",
+    "title": "The 1962 Crash is Happening AGAIN."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=AXzPn8X7nh0",
+    "duration_seconds": 1981,
+    "episode_number": 211,
+    "filename": "audio_files/meet-kevin-20261128-AXzPn8X7nh0.mp3",
+    "guid": "meet-kevin-AXzPn8X7nh0",
+    "published_timestamp": 1795834585,
+    "source_id": "AXzPn8X7nh0",
+    "source_url": "https://www.youtube.com/watch?v=AXzPn8X7nh0",
+    "title": "Elon Musk NEW Speech JUST left them SPEECHLESS"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=suA21sZrItg",
+    "duration_seconds": 1388,
+    "episode_number": 212,
+    "filename": "audio_files/meet-kevin-20261128-suA21sZrItg.mp3",
+    "guid": "meet-kevin-suA21sZrItg",
+    "published_timestamp": 1795846365,
+    "source_id": "suA21sZrItg",
+    "source_url": "https://www.youtube.com/watch?v=suA21sZrItg",
+    "title": "Major Bank *JUST* Collapsed"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=nrCgxDSiNLc",
+    "duration_seconds": 1418,
+    "episode_number": 213,
+    "filename": "audio_files/meet-kevin-20261129-nrCgxDSiNLc.mp3",
+    "guid": "meet-kevin-nrCgxDSiNLc",
+    "published_timestamp": 1795991283,
+    "source_id": "nrCgxDSiNLc",
+    "source_url": "https://www.youtube.com/watch?v=nrCgxDSiNLc",
+    "title": "Friday's Major Bank Failure was WORSE than Thought."
   }
 ]

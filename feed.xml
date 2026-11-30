@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Fri, 27 Nov 2026 21:03:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 22:28:03 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,74 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Friday's Major Bank Failure was WORSE than Thought.</title>
+      <itunes:title>Friday's Major Bank Failure was WORSE than Thought.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=nrCgxDSiNLc</description>
+      <link>https://www.youtube.com/watch?v=nrCgxDSiNLc</link>
+      <pubDate>Sun, 29 Nov 2026 22:28:03 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-nrCgxDSiNLc</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261129-nrCgxDSiNLc.mp3"
+        length="17031093"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:23:38</itunes:duration>
+      <itunes:episode>213</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Major Bank *JUST* Collapsed</title>
+      <itunes:title>Major Bank *JUST* Collapsed</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=suA21sZrItg</description>
+      <link>https://www.youtube.com/watch?v=suA21sZrItg</link>
+      <pubDate>Sat, 28 Nov 2026 06:12:45 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-suA21sZrItg</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261128-suA21sZrItg.mp3"
+        length="16671986"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:23:08</itunes:duration>
+      <itunes:episode>212</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Elon Musk NEW Speech JUST left them SPEECHLESS</title>
+      <itunes:title>Elon Musk NEW Speech JUST left them SPEECHLESS</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=AXzPn8X7nh0</description>
+      <link>https://www.youtube.com/watch?v=AXzPn8X7nh0</link>
+      <pubDate>Sat, 28 Nov 2026 02:56:25 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-AXzPn8X7nh0</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261128-AXzPn8X7nh0.mp3"
+        length="23782717"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:33:01</itunes:duration>
+      <itunes:episode>211</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The 1962 Crash is Happening AGAIN.</title>
+      <itunes:title>The 1962 Crash is Happening AGAIN.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=AXiZXG365tI</description>
+      <link>https://www.youtube.com/watch?v=AXiZXG365tI</link>
+      <pubDate>Sat, 28 Nov 2026 01:06:42 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-AXiZXG365tI</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261128-AXiZXG365tI.mp3"
+        length="16266149"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:22:34</itunes:duration>
+      <itunes:episode>210</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>How to Survive the Coming Job Recession.</title>
       <itunes:title>How to Survive the Coming Job Recession.</itunes:title>
@@ -1027,142 +1095,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:12:37</itunes:duration>
       <itunes:episode>151</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>They JUST Accidentally Revealed the Truth: The AI Bubble</title>
-      <itunes:title>They JUST Accidentally Revealed the Truth: The AI Bubble</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=R6CTLeHIJBY</description>
-      <link>https://www.youtube.com/watch?v=R6CTLeHIJBY</link>
-      <pubDate>Sat, 31 Oct 2026 02:50:49 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-R6CTLeHIJBY</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261031-R6CTLeHIJBY.mp3"
-        length="18752091"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:26:02</itunes:duration>
-      <itunes:episode>150</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Anthropic JUST Crashed the Market: Explained.</title>
-      <itunes:title>Anthropic JUST Crashed the Market: Explained.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=jt9kvVqzo0M</description>
-      <link>https://www.youtube.com/watch?v=jt9kvVqzo0M</link>
-      <pubDate>Fri, 30 Oct 2026 20:31:31 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-jt9kvVqzo0M</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261030-jt9kvVqzo0M.mp3"
-        length="23413168"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:32:30</itunes:duration>
-      <itunes:episode>149</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The War is about to get REALLY BAD</title>
-      <itunes:title>The War is about to get REALLY BAD</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=SrueFYphB4Y</description>
-      <link>https://www.youtube.com/watch?v=SrueFYphB4Y</link>
-      <pubDate>Fri, 30 Oct 2026 16:51:48 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-SrueFYphB4Y</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261030-SrueFYphB4Y.mp3"
-        length="19034703"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:26:25</itunes:duration>
-      <itunes:episode>148</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Binance Hack | Explained.</title>
-      <itunes:title>The Binance Hack | Explained.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=BMO6RQAFGhM</description>
-      <link>https://www.youtube.com/watch?v=BMO6RQAFGhM</link>
-      <pubDate>Fri, 30 Oct 2026 04:27:50 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-BMO6RQAFGhM</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261030-BMO6RQAFGhM.mp3"
-        length="18550128"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:25:45</itunes:duration>
-      <itunes:episode>147</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Negative One Trillion Dollars.</title>
-      <itunes:title>Negative One Trillion Dollars.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=pmqaaMHfcm8</description>
-      <link>https://www.youtube.com/watch?v=pmqaaMHfcm8</link>
-      <pubDate>Thu, 29 Oct 2026 18:22:40 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-pmqaaMHfcm8</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261029-pmqaaMHfcm8.mp3"
-        length="8226053"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:11:25</itunes:duration>
-      <itunes:episode>146</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>We need to Talk.</title>
-      <itunes:title>We need to Talk.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=sP9bfi2Tbvg</description>
-      <link>https://www.youtube.com/watch?v=sP9bfi2Tbvg</link>
-      <pubDate>Thu, 29 Oct 2026 15:03:00 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-sP9bfi2Tbvg</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261029-sP9bfi2Tbvg.mp3"
-        length="16061847"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:22:18</itunes:duration>
-      <itunes:episode>145</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>HOLY AI Merger: Nvidia's AI Stocks Marvell &amp; Lumentum MERGING</title>
-      <itunes:title>HOLY AI Merger: Nvidia's AI Stocks Marvell &amp; Lumentum MERGING</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7j2C87An-SM</description>
-      <link>https://www.youtube.com/watch?v=7j2C87An-SM</link>
-      <pubDate>Thu, 29 Oct 2026 04:34:04 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-7j2C87An-SM</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261029-7j2C87An-SM.mp3"
-        length="17946592"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:24:55</itunes:duration>
-      <itunes:episode>144</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>It's OVER for these Home Buyers | The Housing Crash.</title>
-      <itunes:title>It's OVER for these Home Buyers | The Housing Crash.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=tCY71_jQp24</description>
-      <link>https://www.youtube.com/watch?v=tCY71_jQp24</link>
-      <pubDate>Thu, 29 Oct 2026 02:58:52 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-tCY71_jQp24</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261029-tCY71_jQp24.mp3"
-        length="10944119"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:15:11</itunes:duration>
-      <itunes:episode>143</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
