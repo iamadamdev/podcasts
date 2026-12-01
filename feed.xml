@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 17:19:07 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 13:42:36 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>The First Domino *JUST* Fell.</title>
+      <itunes:title>The First Domino *JUST* Fell.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=UCoZt1sCgjA</description>
+      <link>https://www.youtube.com/watch?v=UCoZt1sCgjA</link>
+      <pubDate>Tue, 01 Dec 2026 13:42:36 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-UCoZt1sCgjA</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261201-UCoZt1sCgjA.mp3"
+        length="18192384"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:25:15</itunes:duration>
+      <itunes:episode>215</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Stock Collapse: Buy or Run NOW?</title>
       <itunes:title>The Stock Collapse: Buy or Run NOW?</itunes:title>
@@ -1095,23 +1112,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:22:45</itunes:duration>
       <itunes:episode>152</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>You've been WARNED.</title>
-      <itunes:title>You've been WARNED.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=5PPwXRkbNxM</description>
-      <link>https://www.youtube.com/watch?v=5PPwXRkbNxM</link>
-      <pubDate>Sun, 01 Nov 2026 00:40:31 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-5PPwXRkbNxM</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261101-5PPwXRkbNxM.mp3"
-        length="9090274"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:12:37</itunes:duration>
-      <itunes:episode>151</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
