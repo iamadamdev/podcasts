@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Tue, 01 Dec 2026 13:42:36 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:55:37 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Jensen Screwed Us.</title>
+      <itunes:title>Jensen Screwed Us.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=RofloZ7-vqM</description>
+      <link>https://www.youtube.com/watch?v=RofloZ7-vqM</link>
+      <pubDate>Wed, 02 Dec 2026 17:55:37 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-RofloZ7-vqM</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261202-RofloZ7-vqM.mp3"
+        length="21680922"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:30:06</itunes:duration>
+      <itunes:episode>216</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The First Domino *JUST* Fell.</title>
       <itunes:title>The First Domino *JUST* Fell.</itunes:title>
@@ -1044,23 +1061,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:16:08</itunes:duration>
       <itunes:episode>156</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>SHOCKING DATA *Update*: Florida Lear Jet CRASH.</title>
-      <itunes:title>SHOCKING DATA *Update*: Florida Lear Jet CRASH.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=X1Cu5InB6k4</description>
-      <link>https://www.youtube.com/watch?v=X1Cu5InB6k4</link>
-      <pubDate>Mon, 02 Nov 2026 19:28:53 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-X1Cu5InB6k4</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261102-X1Cu5InB6k4.mp3"
-        length="20947450"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:29:05</itunes:duration>
-      <itunes:episode>155</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
