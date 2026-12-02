@@ -1064,22 +1064,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>The Final Hours on Iran: Prepare.</title>
-      <itunes:title>The Final Hours on Iran: Prepare.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=t0BEVSmy5xk</description>
-      <link>https://www.youtube.com/watch?v=t0BEVSmy5xk</link>
-      <pubDate>Mon, 02 Nov 2026 15:11:54 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-t0BEVSmy5xk</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261102-t0BEVSmy5xk.mp3"
-        length="12990206"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:18:02</itunes:duration>
-      <itunes:episode>154</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
