@@ -1081,39 +1081,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>HORRIFIC: Florida Learjet Crash Audio [9 Dead] | Explained.</title>
-      <itunes:title>HORRIFIC: Florida Learjet Crash Audio [9 Dead] | Explained.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=M8Gjk4rTNaQ</description>
-      <link>https://www.youtube.com/watch?v=M8Gjk4rTNaQ</link>
-      <pubDate>Sun, 01 Nov 2026 22:21:37 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-M8Gjk4rTNaQ</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261101-M8Gjk4rTNaQ.mp3"
-        length="15897298"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:22:04</itunes:duration>
-      <itunes:episode>153</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>How the Election will Damage Stocks: Prepare.</title>
-      <itunes:title>How the Election will Damage Stocks: Prepare.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7KqjagCM80I</description>
-      <link>https://www.youtube.com/watch?v=7KqjagCM80I</link>
-      <pubDate>Sun, 01 Nov 2026 19:18:43 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-7KqjagCM80I</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261101-7KqjagCM80I.mp3"
-        length="16387120"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:22:45</itunes:duration>
-      <itunes:episode>152</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
