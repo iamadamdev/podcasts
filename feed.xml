@@ -1047,22 +1047,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Trump Accepts Iran Deal Framework | Market Dot Com CRASH Levels.</title>
-      <itunes:title>Trump Accepts Iran Deal Framework | Market Dot Com CRASH Levels.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=uEAn9TO6aew</description>
-      <link>https://www.youtube.com/watch?v=uEAn9TO6aew</link>
-      <pubDate>Tue, 03 Nov 2026 14:11:45 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-uEAn9TO6aew</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261103-uEAn9TO6aew.mp3"
-        length="11627977"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:16:08</itunes:duration>
-      <itunes:episode>156</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
