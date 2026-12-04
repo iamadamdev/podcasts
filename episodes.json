@@ -1,30 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=-UiDN400X-c",
-    "duration_seconds": 1719,
-    "episode_number": 157,
-    "filename": "audio_files/meet-kevin-20261103--UiDN400X-c.mp3",
-    "guid": "meet-kevin--UiDN400X-c",
-    "published_timestamp": 1793731304,
-    "source_id": "-UiDN400X-c",
-    "source_url": "https://www.youtube.com/watch?v=-UiDN400X-c",
-    "title": "Learjet Crash Stabilizer Found (BROKE OFF!!) & Victim Profiles: N722BD Crash."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=SLG4LOeBjek",
-    "duration_seconds": 2083,
-    "episode_number": 158,
-    "filename": "audio_files/meet-kevin-20261103-SLG4LOeBjek.mp3",
-    "guid": "meet-kevin-SLG4LOeBjek",
-    "published_timestamp": 1793746350,
-    "source_id": "SLG4LOeBjek",
-    "source_url": "https://www.youtube.com/watch?v=SLG4LOeBjek",
-    "title": "The Start of the AI Boom (Or Depression) [How Cooked are We?!?!]"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=sRAzMmbzAYc",
     "duration_seconds": 1358,
     "episode_number": 159,
@@ -718,5 +694,29 @@
     "source_id": "RofloZ7-vqM",
     "source_url": "https://www.youtube.com/watch?v=RofloZ7-vqM",
     "title": "Jensen Screwed Us."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=EkH78V3b4tU",
+    "duration_seconds": 1310,
+    "episode_number": 217,
+    "filename": "audio_files/meet-kevin-20261203-EkH78V3b4tU.mp3",
+    "guid": "meet-kevin-EkH78V3b4tU",
+    "published_timestamp": 1796323174,
+    "source_id": "EkH78V3b4tU",
+    "source_url": "https://www.youtube.com/watch?v=EkH78V3b4tU",
+    "title": "NSA *JUST* Warned: Banks & Crypto are Screwed [Cryptography Breach]"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=KTWsGgTx93c",
+    "duration_seconds": 1438,
+    "episode_number": 218,
+    "filename": "audio_files/meet-kevin-20261203-KTWsGgTx93c.mp3",
+    "guid": "meet-kevin-KTWsGgTx93c",
+    "published_timestamp": 1796337390,
+    "source_id": "KTWsGgTx93c",
+    "source_url": "https://www.youtube.com/watch?v=KTWsGgTx93c",
+    "title": "The Jensen Congressional Hearing was a Sh*t Show."
   }
 ]
