@@ -1030,22 +1030,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>OMG WHAT'S HAPPENING</title>
-      <itunes:title>OMG WHAT'S HAPPENING</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=rf6eHOe_jT0</description>
-      <link>https://www.youtube.com/watch?v=rf6eHOe_jT0</link>
-      <pubDate>Wed, 04 Nov 2026 16:02:12 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-rf6eHOe_jT0</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261104-rf6eHOe_jT0.mp3"
-        length="17365945"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:24:06</itunes:duration>
-      <itunes:episode>161</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
