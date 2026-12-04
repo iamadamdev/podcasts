@@ -1,30 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=sRAzMmbzAYc",
-    "duration_seconds": 1358,
-    "episode_number": 159,
-    "filename": "audio_files/meet-kevin-20261104-sRAzMmbzAYc.mp3",
-    "guid": "meet-kevin-sRAzMmbzAYc",
-    "published_timestamp": 1793770151,
-    "source_id": "sRAzMmbzAYc",
-    "source_url": "https://www.youtube.com/watch?v=sRAzMmbzAYc",
-    "title": "YIKES: The Election JUST Flipped Everything."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=JYTNMKnbr2E",
-    "duration_seconds": 1033,
-    "episode_number": 160,
-    "filename": "audio_files/meet-kevin-20261104-JYTNMKnbr2E.mp3",
-    "guid": "meet-kevin-JYTNMKnbr2E",
-    "published_timestamp": 1793799641,
-    "source_id": "JYTNMKnbr2E",
-    "source_url": "https://www.youtube.com/watch?v=JYTNMKnbr2E",
-    "title": "Investing in AI Venture Capital with Just $500 (Here’s How)"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=rf6eHOe_jT0",
     "duration_seconds": 1446,
     "episode_number": 161,
@@ -718,5 +694,29 @@
     "source_id": "KTWsGgTx93c",
     "source_url": "https://www.youtube.com/watch?v=KTWsGgTx93c",
     "title": "The Jensen Congressional Hearing was a Sh*t Show."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=zzBBWzF1LVs",
+    "duration_seconds": 2030,
+    "episode_number": 219,
+    "filename": "audio_files/meet-kevin-20261204-zzBBWzF1LVs.mp3",
+    "guid": "meet-kevin-zzBBWzF1LVs",
+    "published_timestamp": 1796356826,
+    "source_id": "zzBBWzF1LVs",
+    "source_url": "https://www.youtube.com/watch?v=zzBBWzF1LVs",
+    "title": "We need to Talk about Tesla (and SpaceX)."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=C5YY9jr2gv0",
+    "duration_seconds": 805,
+    "episode_number": 220,
+    "filename": "audio_files/meet-kevin-20261204-C5YY9jr2gv0.mp3",
+    "guid": "meet-kevin-C5YY9jr2gv0",
+    "published_timestamp": 1796392926,
+    "source_id": "C5YY9jr2gv0",
+    "source_url": "https://www.youtube.com/watch?v=C5YY9jr2gv0",
+    "title": "The Economy JUST Sh*t its Pants."
   }
 ]
