@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Fri, 04 Dec 2026 22:18:24 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:39:41 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,40 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Ah F**K.... Elon......</title>
+      <itunes:title>Ah F**K.... Elon......</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OonYW--7ddA</description>
+      <link>https://www.youtube.com/watch?v=OonYW--7ddA</link>
+      <pubDate>Tue, 08 Dec 2026 22:39:41 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-OonYW--7ddA</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261208-OonYW--7ddA.mp3"
+        length="18250184"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:25:20</itunes:duration>
+      <itunes:episode>223</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Jensen *Indictment* | The Nvidia Situation is WORSENING</title>
+      <itunes:title>Jensen *Indictment* | The Nvidia Situation is WORSENING</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=UX6YN8XmRHw</description>
+      <link>https://www.youtube.com/watch?v=UX6YN8XmRHw</link>
+      <pubDate>Tue, 08 Dec 2026 17:55:19 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-UX6YN8XmRHw</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261208-UX6YN8XmRHw.mp3"
+        length="23653128"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:32:50</itunes:duration>
+      <itunes:episode>222</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Firing the CEO of Nvidia Again | 10Q Scandal</title>
       <itunes:title>Firing the CEO of Nvidia Again | 10Q Scandal</itunes:title>
@@ -942,23 +976,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:30:17</itunes:duration>
       <itunes:episode>168</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Trump's NEW Operation in Iran: Prepare.</title>
-      <itunes:title>Trump's NEW Operation in Iran: Prepare.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=tFJBR8mQqRA</description>
-      <link>https://www.youtube.com/watch?v=tFJBR8mQqRA</link>
-      <pubDate>Sun, 08 Nov 2026 19:42:10 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-tFJBR8mQqRA</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261108-tFJBR8mQqRA.mp3"
-        length="13272986"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:18:25</itunes:duration>
-      <itunes:episode>167</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>

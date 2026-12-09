@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=tFJBR8mQqRA",
-    "duration_seconds": 1105,
-    "episode_number": 167,
-    "filename": "audio_files/meet-kevin-20261108-tFJBR8mQqRA.mp3",
-    "guid": "meet-kevin-tFJBR8mQqRA",
-    "published_timestamp": 1794166930,
-    "source_id": "tFJBR8mQqRA",
-    "source_url": "https://www.youtube.com/watch?v=tFJBR8mQqRA",
-    "title": "Trump's NEW Operation in Iran: Prepare."
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=Ft6ce7F3U8s",
     "duration_seconds": 1817,
     "episode_number": 168,
@@ -658,5 +646,29 @@
     "source_id": "Zzcr9IICcc0",
     "source_url": "https://www.youtube.com/watch?v=Zzcr9IICcc0",
     "title": "Firing the CEO of Nvidia Again | 10Q Scandal"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=UX6YN8XmRHw",
+    "duration_seconds": 1970,
+    "episode_number": 222,
+    "filename": "audio_files/meet-kevin-20261208-UX6YN8XmRHw.mp3",
+    "guid": "meet-kevin-UX6YN8XmRHw",
+    "published_timestamp": 1796752519,
+    "source_id": "UX6YN8XmRHw",
+    "source_url": "https://www.youtube.com/watch?v=UX6YN8XmRHw",
+    "title": "Jensen *Indictment* | The Nvidia Situation is WORSENING"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OonYW--7ddA",
+    "duration_seconds": 1520,
+    "episode_number": 223,
+    "filename": "audio_files/meet-kevin-20261208-OonYW--7ddA.mp3",
+    "guid": "meet-kevin-OonYW--7ddA",
+    "published_timestamp": 1796769581,
+    "source_id": "OonYW--7ddA",
+    "source_url": "https://www.youtube.com/watch?v=OonYW--7ddA",
+    "title": "Ah F**K.... Elon......"
   }
 ]
