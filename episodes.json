@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=mWpmwgkjW5I",
-    "duration_seconds": 2367,
-    "episode_number": 170,
-    "filename": "audio_files/meet-kevin-20261110-mWpmwgkjW5I.mp3",
-    "guid": "meet-kevin-mWpmwgkjW5I",
-    "published_timestamp": 1794271886,
-    "source_id": "mWpmwgkjW5I",
-    "source_url": "https://www.youtube.com/watch?v=mWpmwgkjW5I",
-    "title": "New Evidence Found: Learjet 60 Crash"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=WDosULDZRDI",
     "duration_seconds": 1703,
     "episode_number": 171,
@@ -670,5 +658,17 @@
     "source_id": "8dM7PMkYHnc",
     "source_url": "https://www.youtube.com/watch?v=8dM7PMkYHnc",
     "title": "The Fed *JUST* F**Ked Christmas!"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=-6l9j7431kM",
+    "duration_seconds": 1239,
+    "episode_number": 226,
+    "filename": "audio_files/meet-kevin-20261210--6l9j7431kM.mp3",
+    "guid": "meet-kevin--6l9j7431kM",
+    "published_timestamp": 1796867039,
+    "source_id": "-6l9j7431kM",
+    "source_url": "https://www.youtube.com/watch?v=-6l9j7431kM",
+    "title": "HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT"
   }
 ]
