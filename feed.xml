@@ -962,22 +962,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Lawsuit Filed: Nvidia Stock &amp; Corruption Allegations.</title>
-      <itunes:title>Lawsuit Filed: Nvidia Stock &amp; Corruption Allegations.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=WDosULDZRDI</description>
-      <link>https://www.youtube.com/watch?v=WDosULDZRDI</link>
-      <pubDate>Tue, 10 Nov 2026 17:00:21 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-WDosULDZRDI</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261110-WDosULDZRDI.mp3"
-        length="20449852"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:28:23</itunes:duration>
-      <itunes:episode>171</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
