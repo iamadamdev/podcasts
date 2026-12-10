@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7oqw7rFE-AE",
-    "duration_seconds": 1062,
-    "episode_number": 169,
-    "filename": "audio_files/meet-kevin-20261109-7oqw7rFE-AE.mp3",
-    "guid": "meet-kevin-7oqw7rFE-AE",
-    "published_timestamp": 1794245571,
-    "source_id": "7oqw7rFE-AE",
-    "source_url": "https://www.youtube.com/watch?v=7oqw7rFE-AE",
-    "title": "Prepare for Tomorrow: VIOLENT Stock Market"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=mWpmwgkjW5I",
     "duration_seconds": 2367,
     "episode_number": 170,
@@ -670,5 +658,17 @@
     "source_id": "FejhvoqHO3s",
     "source_url": "https://www.youtube.com/watch?v=FejhvoqHO3s",
     "title": "Watch BEFORE the Fed."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=8dM7PMkYHnc",
+    "duration_seconds": 1176,
+    "episode_number": 225,
+    "filename": "audio_files/meet-kevin-20261209-8dM7PMkYHnc.mp3",
+    "guid": "meet-kevin-8dM7PMkYHnc",
+    "published_timestamp": 1796851962,
+    "source_id": "8dM7PMkYHnc",
+    "source_url": "https://www.youtube.com/watch?v=8dM7PMkYHnc",
+    "title": "The Fed *JUST* F**Ked Christmas!"
   }
 ]
