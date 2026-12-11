@@ -962,22 +962,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>The Fed JUST Released their Great Reset Economic Playbook.</title>
-      <itunes:title>The Fed JUST Released their Great Reset Economic Playbook.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=v-B79qJ6df0</description>
-      <link>https://www.youtube.com/watch?v=v-B79qJ6df0</link>
-      <pubDate>Wed, 11 Nov 2026 16:37:35 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-v-B79qJ6df0</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261111-v-B79qJ6df0.mp3"
-        length="21331255"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:29:37</itunes:duration>
-      <itunes:episode>172</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
