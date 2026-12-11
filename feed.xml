@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Thu, 10 Dec 2026 01:43:59 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:25:30 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>The UNTHINKABLE is About to Happen to Stocks (Emergency Update)</title>
+      <itunes:title>The UNTHINKABLE is About to Happen to Stocks (Emergency Update)</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=DLXD36Rx5tw</description>
+      <link>https://www.youtube.com/watch?v=DLXD36Rx5tw</link>
+      <pubDate>Fri, 11 Dec 2026 00:25:30 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-DLXD36Rx5tw</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261211-DLXD36Rx5tw.mp3"
+        length="27762103"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:38:32</itunes:duration>
+      <itunes:episode>227</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT</title>
       <itunes:title>HOLY SH*T NVIDIA'S SCANDAL FILING IS OUT</itunes:title>
