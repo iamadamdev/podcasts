@@ -1,78 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=2I9KLQSHn_s",
-    "duration_seconds": 1008,
-    "episode_number": 174,
-    "filename": "audio_files/meet-kevin-20261112-2I9KLQSHn_s.mp3",
-    "guid": "meet-kevin-2I9KLQSHn_s",
-    "published_timestamp": 1794443697,
-    "source_id": "2I9KLQSHn_s",
-    "source_url": "https://www.youtube.com/watch?v=2I9KLQSHn_s",
-    "title": "*Caught on Camera* JENSEN is getting FIRED | 2nd Affair REVEALED"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=0A9uTZ4Q27M",
-    "duration_seconds": 710,
-    "episode_number": 175,
-    "filename": "audio_files/meet-kevin-20261112-0A9uTZ4Q27M.mp3",
-    "guid": "meet-kevin-0A9uTZ4Q27M",
-    "published_timestamp": 1794496092,
-    "source_id": "0A9uTZ4Q27M",
-    "source_url": "https://www.youtube.com/watch?v=0A9uTZ4Q27M",
-    "title": "Nvidia *JUST* FIRED Jensen. Elon Offers Jensen Job!!!!"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=fbC79vAIWWM",
-    "duration_seconds": 1687,
-    "episode_number": 176,
-    "filename": "audio_files/meet-kevin-20261113-fbC79vAIWWM.mp3",
-    "guid": "meet-kevin-fbC79vAIWWM",
-    "published_timestamp": 1794539109,
-    "source_id": "fbC79vAIWWM",
-    "source_url": "https://www.youtube.com/watch?v=fbC79vAIWWM",
-    "title": "Nvidia CEO *JUST* Lawyered Up! 3rd Affair & FIRED"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=JdDKaP_xdh0",
-    "duration_seconds": 886,
-    "episode_number": 177,
-    "filename": "audio_files/meet-kevin-20261113-JdDKaP_xdh0.mp3",
-    "guid": "meet-kevin-JdDKaP_xdh0",
-    "published_timestamp": 1794579497,
-    "source_id": "JdDKaP_xdh0",
-    "source_url": "https://www.youtube.com/watch?v=JdDKaP_xdh0",
-    "title": "The Fed Just Hit the Panic Button."
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=vGjX5vARV9Q",
-    "duration_seconds": 1793,
-    "episode_number": 178,
-    "filename": "audio_files/meet-kevin-20261113-vGjX5vARV9Q.mp3",
-    "guid": "meet-kevin-vGjX5vARV9Q",
-    "published_timestamp": 1794613981,
-    "source_id": "vGjX5vARV9Q",
-    "source_url": "https://www.youtube.com/watch?v=vGjX5vARV9Q",
-    "title": "Airbase Red Alert & NATIONWIDE FAA Ground Stop Explained"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=pg1ucywxTh0",
-    "duration_seconds": 1132,
-    "episode_number": 179,
-    "filename": "audio_files/meet-kevin-20261114-pg1ucywxTh0.mp3",
-    "guid": "meet-kevin-pg1ucywxTh0",
-    "published_timestamp": 1794622201,
-    "source_id": "pg1ucywxTh0",
-    "source_url": "https://www.youtube.com/watch?v=pg1ucywxTh0",
-    "title": "Elon JUST Started Selling Cybercabs for $299/mo"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=axiCoySOyBY",
     "duration_seconds": 1217,
     "episode_number": 180,
@@ -658,5 +586,17 @@
     "source_id": "W7kGc3RzpDM",
     "source_url": "https://www.youtube.com/watch?v=W7kGc3RzpDM",
     "title": "liquidated."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=_kehORy5wEU",
+    "duration_seconds": 764,
+    "episode_number": 229,
+    "filename": "audio_files/meet-kevin-20261212-_kehORy5wEU.mp3",
+    "guid": "meet-kevin-_kehORy5wEU",
+    "published_timestamp": 1797095942,
+    "source_id": "_kehORy5wEU",
+    "source_url": "https://www.youtube.com/watch?v=_kehORy5wEU",
+    "title": "OpenAI is Collapsing."
   }
 ]
