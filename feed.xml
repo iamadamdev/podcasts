@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Sat, 12 Dec 2026 17:19:02 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:06:26 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>The Debt Collapse is Coming Due | Stocks are NOT Prepared.</title>
+      <itunes:title>The Debt Collapse is Coming Due | Stocks are NOT Prepared.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=jXmH4PNBKms</description>
+      <link>https://www.youtube.com/watch?v=jXmH4PNBKms</link>
+      <pubDate>Mon, 14 Dec 2026 19:06:26 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-jXmH4PNBKms</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261214-jXmH4PNBKms.mp3"
+        length="18132811"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:25:10</itunes:duration>
+      <itunes:episode>230</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>OpenAI is Collapsing.</title>
       <itunes:title>OpenAI is Collapsing.</itunes:title>
@@ -857,23 +874,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:29:59</itunes:duration>
       <itunes:episode>181</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Return of Nvidia's CEO Jensen Huang.</title>
-      <itunes:title>The Return of Nvidia's CEO Jensen Huang.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=axiCoySOyBY</description>
-      <link>https://www.youtube.com/watch?v=axiCoySOyBY</link>
-      <pubDate>Sat, 14 Nov 2026 19:02:29 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-axiCoySOyBY</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261114-axiCoySOyBY.mp3"
-        length="14618551"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:20:17</itunes:duration>
-      <itunes:episode>180</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
