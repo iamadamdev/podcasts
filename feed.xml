@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 16:50:45 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:11:26 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>going to zero...</title>
+      <itunes:title>going to zero...</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=2tRjQD1WKLI</description>
+      <link>https://www.youtube.com/watch?v=2tRjQD1WKLI</link>
+      <pubDate>Tue, 15 Dec 2026 19:11:26 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-2tRjQD1WKLI</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261215-2tRjQD1WKLI.mp3"
+        length="13025544"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:18:04</itunes:duration>
+      <itunes:episode>232</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Housing Recession has Begun.</title>
       <itunes:title>The Housing Recession has Begun.</itunes:title>
@@ -874,23 +891,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:24:23</itunes:duration>
       <itunes:episode>182</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Jensen Accepts: Return as Nvidia CEO.</title>
-      <itunes:title>Jensen Accepts: Return as Nvidia CEO.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=WJv-1MammyE</description>
-      <link>https://www.youtube.com/watch?v=WJv-1MammyE</link>
-      <pubDate>Sun, 15 Nov 2026 23:16:47 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-WJv-1MammyE</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261115-WJv-1MammyE.mp3"
-        length="21595338"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:29:59</itunes:duration>
-      <itunes:episode>181</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
