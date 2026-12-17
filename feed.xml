@@ -877,22 +877,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>The Nvidia &amp; Jensen Market Collapse Begins.</title>
-      <itunes:title>The Nvidia &amp; Jensen Market Collapse Begins.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=jUlIobFTg5E</description>
-      <link>https://www.youtube.com/watch?v=jUlIobFTg5E</link>
-      <pubDate>Mon, 16 Nov 2026 18:00:35 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-jUlIobFTg5E</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261116-jUlIobFTg5E.mp3"
-        length="17567130"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:24:23</itunes:duration>
-      <itunes:episode>182</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
