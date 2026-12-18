@@ -809,22 +809,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Nvidia DISASTER | Jensen *REJECTED*</title>
-      <itunes:title>Nvidia DISASTER | Jensen *REJECTED*</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=cXMprxBM7Ug</description>
-      <link>https://www.youtube.com/watch?v=cXMprxBM7Ug</link>
-      <pubDate>Wed, 18 Nov 2026 01:25:27 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-cXMprxBM7Ug</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261118-cXMprxBM7Ug.mp3"
-        length="17100844"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:23:44</itunes:duration>
-      <itunes:episode>187</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
