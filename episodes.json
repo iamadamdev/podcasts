@@ -1,30 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=dogmDx8j2fA",
-    "duration_seconds": 1274,
-    "episode_number": 185,
-    "filename": "audio_files/meet-kevin-20261117-dogmDx8j2fA.mp3",
-    "guid": "meet-kevin-dogmDx8j2fA",
-    "published_timestamp": 1794937696,
-    "source_id": "dogmDx8j2fA",
-    "source_url": "https://www.youtube.com/watch?v=dogmDx8j2fA",
-    "title": "JENSEN CONFIRMS"
-  },
-  {
-    "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OzdQRWazdE4",
-    "duration_seconds": 1071,
-    "episode_number": 186,
-    "filename": "audio_files/meet-kevin-20261117-OzdQRWazdE4.mp3",
-    "guid": "meet-kevin-OzdQRWazdE4",
-    "published_timestamp": 1794952754,
-    "source_id": "OzdQRWazdE4",
-    "source_url": "https://www.youtube.com/watch?v=OzdQRWazdE4",
-    "title": "Cops Called: Nvidia Earnings Breakdown & SEC Investigation"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=cXMprxBM7Ug",
     "duration_seconds": 1424,
     "episode_number": 187,
@@ -574,5 +550,17 @@
     "source_id": "2tRjQD1WKLI",
     "source_url": "https://www.youtube.com/watch?v=2tRjQD1WKLI",
     "title": "going to zero..."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OqxGWzwke4k",
+    "duration_seconds": 1880,
+    "episode_number": 233,
+    "filename": "audio_files/meet-kevin-20261217-OqxGWzwke4k.mp3",
+    "guid": "meet-kevin-OqxGWzwke4k",
+    "published_timestamp": 1797534798,
+    "source_id": "OqxGWzwke4k",
+    "source_url": "https://www.youtube.com/watch?v=OqxGWzwke4k",
+    "title": "Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market"
   }
 ]

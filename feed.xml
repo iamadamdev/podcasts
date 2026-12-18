@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Tue, 15 Dec 2026 19:11:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:13:18 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market</title>
+      <itunes:title>Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OqxGWzwke4k</description>
+      <link>https://www.youtube.com/watch?v=OqxGWzwke4k</link>
+      <pubDate>Thu, 17 Dec 2026 19:13:18 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-OqxGWzwke4k</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261217-OqxGWzwke4k.mp3"
+        length="22574301"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:31:20</itunes:duration>
+      <itunes:episode>233</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>going to zero...</title>
       <itunes:title>going to zero...</itunes:title>
@@ -806,40 +823,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:23:44</itunes:duration>
       <itunes:episode>187</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Cops Called: Nvidia Earnings Breakdown &amp; SEC Investigation</title>
-      <itunes:title>Cops Called: Nvidia Earnings Breakdown &amp; SEC Investigation</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=OzdQRWazdE4</description>
-      <link>https://www.youtube.com/watch?v=OzdQRWazdE4</link>
-      <pubDate>Tue, 17 Nov 2026 21:59:14 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-OzdQRWazdE4</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261117-OzdQRWazdE4.mp3"
-        length="12869483"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:17:51</itunes:duration>
-      <itunes:episode>186</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>JENSEN CONFIRMS</title>
-      <itunes:title>JENSEN CONFIRMS</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=dogmDx8j2fA</description>
-      <link>https://www.youtube.com/watch?v=dogmDx8j2fA</link>
-      <pubDate>Tue, 17 Nov 2026 17:48:16 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-dogmDx8j2fA</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261117-dogmDx8j2fA.mp3"
-        length="15299758"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:21:14</itunes:duration>
-      <itunes:episode>185</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
