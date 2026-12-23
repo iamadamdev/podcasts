@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Thu, 17 Dec 2026 19:13:18 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 20:45:54 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,23 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Trump JUST f**k'd stocks</title>
+      <itunes:title>Trump JUST f**k'd stocks</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=8AMAF-KrsBI</description>
+      <link>https://www.youtube.com/watch?v=8AMAF-KrsBI</link>
+      <pubDate>Tue, 22 Dec 2026 20:45:54 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-8AMAF-KrsBI</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261222-8AMAF-KrsBI.mp3"
+        length="14149133"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:19:38</itunes:duration>
+      <itunes:episode>234</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market</title>
       <itunes:title>Lutnick SHOCKING Testimony JUST FLIPPED the Stock Market</itunes:title>
@@ -653,23 +670,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:09:27</itunes:duration>
       <itunes:episode>197</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>The Start of Recession.</title>
-      <itunes:title>The Start of Recession.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=SKkiIdfsHGo</description>
-      <link>https://www.youtube.com/watch?v=SKkiIdfsHGo</link>
-      <pubDate>Sun, 22 Nov 2026 19:35:35 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-SKkiIdfsHGo</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261122-SKkiIdfsHGo.mp3"
-        length="21641918"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:30:03</itunes:duration>
-      <itunes:episode>196</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
