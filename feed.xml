@@ -656,22 +656,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Jensen is OFFICIALLY BACK!!! Nvidia!!</title>
-      <itunes:title>Jensen is OFFICIALLY BACK!!! Nvidia!!</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=fCEY_9vg6Xk</description>
-      <link>https://www.youtube.com/watch?v=fCEY_9vg6Xk</link>
-      <pubDate>Mon, 23 Nov 2026 14:18:26 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-fCEY_9vg6Xk</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261123-fCEY_9vg6Xk.mp3"
-        length="6815418"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:09:27</itunes:duration>
-      <itunes:episode>197</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
