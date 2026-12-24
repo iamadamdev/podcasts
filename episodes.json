@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=R2h713oaklU",
-    "duration_seconds": 2347,
-    "episode_number": 198,
-    "filename": "audio_files/meet-kevin-20261123-R2h713oaklU.mp3",
-    "guid": "meet-kevin-R2h713oaklU",
-    "published_timestamp": 1795457338,
-    "source_id": "R2h713oaklU",
-    "source_url": "https://www.youtube.com/watch?v=R2h713oaklU",
-    "title": "What Trump JUST Said!"
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=9apc5YGrqA4",
     "duration_seconds": 1608,
     "episode_number": 199,
@@ -442,5 +430,17 @@
     "source_id": "8AMAF-KrsBI",
     "source_url": "https://www.youtube.com/watch?v=8AMAF-KrsBI",
     "title": "Trump JUST f**k'd stocks"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=V90J7wOXENo",
+    "duration_seconds": 1114,
+    "episode_number": 235,
+    "filename": "audio_files/meet-kevin-20261223-V90J7wOXENo.mp3",
+    "guid": "meet-kevin-V90J7wOXENo",
+    "published_timestamp": 1798063095,
+    "source_id": "V90J7wOXENo",
+    "source_url": "https://www.youtube.com/watch?v=V90J7wOXENo",
+    "title": "TRUMP JUST DOUBLE TACO'd!!!"
   }
 ]
