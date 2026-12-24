@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=9apc5YGrqA4",
-    "duration_seconds": 1608,
-    "episode_number": 199,
-    "filename": "audio_files/meet-kevin-20261124-9apc5YGrqA4.mp3",
-    "guid": "meet-kevin-9apc5YGrqA4",
-    "published_timestamp": 1795528852,
-    "source_id": "9apc5YGrqA4",
-    "source_url": "https://www.youtube.com/watch?v=9apc5YGrqA4",
-    "title": "Tesla is about to Explode."
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=6K4aaQQ3fIY",
     "duration_seconds": 1287,
     "episode_number": 200,
@@ -442,5 +430,17 @@
     "source_id": "V90J7wOXENo",
     "source_url": "https://www.youtube.com/watch?v=V90J7wOXENo",
     "title": "TRUMP JUST DOUBLE TACO'd!!!"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=V8DDowv_UqI",
+    "duration_seconds": 833,
+    "episode_number": 236,
+    "filename": "audio_files/meet-kevin-20261224-V8DDowv_UqI.mp3",
+    "guid": "meet-kevin-V8DDowv_UqI",
+    "published_timestamp": 1798073823,
+    "source_id": "V8DDowv_UqI",
+    "source_url": "https://www.youtube.com/watch?v=V8DDowv_UqI",
+    "title": "Tom Lee JUST Rugged $118 MILLION"
   }
 ]
