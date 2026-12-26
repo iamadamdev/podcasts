@@ -605,39 +605,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>The Coming 2027 Housing Market Disaster.</title>
-      <itunes:title>The Coming 2027 Housing Market Disaster.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=Imw9-50PJWI</description>
-      <link>https://www.youtube.com/watch?v=Imw9-50PJWI</link>
-      <pubDate>Wed, 25 Nov 2026 23:10:16 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-Imw9-50PJWI</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261125-Imw9-50PJWI.mp3"
-        length="20763484"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:28:49</itunes:duration>
-      <itunes:episode>203</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>How R*tarded is Buying the Dip Right NOW?</title>
-      <itunes:title>How R*tarded is Buying the Dip Right NOW?</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=SecQgkVR1sU</description>
-      <link>https://www.youtube.com/watch?v=SecQgkVR1sU</link>
-      <pubDate>Wed, 25 Nov 2026 18:19:11 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-SecQgkVR1sU</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261125-SecQgkVR1sU.mp3"
-        length="33649892"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:46:43</itunes:duration>
-      <itunes:episode>202</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
