@@ -469,22 +469,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>The Stock Collapse: Buy or Run NOW?</title>
-      <itunes:title>The Stock Collapse: Buy or Run NOW?</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=IlTHGU-zoj8</description>
-      <link>https://www.youtube.com/watch?v=IlTHGU-zoj8</link>
-      <pubDate>Mon, 30 Nov 2026 17:19:07 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-IlTHGU-zoj8</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261130-IlTHGU-zoj8.mp3"
-        length="22553712"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:31:19</itunes:duration>
-      <itunes:episode>214</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
