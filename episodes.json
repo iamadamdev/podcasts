@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=nrCgxDSiNLc",
-    "duration_seconds": 1418,
-    "episode_number": 213,
-    "filename": "audio_files/meet-kevin-20261129-nrCgxDSiNLc.mp3",
-    "guid": "meet-kevin-nrCgxDSiNLc",
-    "published_timestamp": 1795991283,
-    "source_id": "nrCgxDSiNLc",
-    "source_url": "https://www.youtube.com/watch?v=nrCgxDSiNLc",
-    "title": "Friday's Major Bank Failure was WORSE than Thought."
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=IlTHGU-zoj8",
     "duration_seconds": 1879,
     "episode_number": 214,
@@ -310,5 +298,29 @@
     "source_id": "h0M2hC2mYQE",
     "source_url": "https://www.youtube.com/watch?v=h0M2hC2mYQE",
     "title": "Why Trump JUST Bombed Cuba [Full Details]"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7qgW9BN405U",
+    "duration_seconds": 977,
+    "episode_number": 239,
+    "filename": "audio_files/meet-kevin-20261229-7qgW9BN405U.mp3",
+    "guid": "meet-kevin-7qgW9BN405U",
+    "published_timestamp": 1798567835,
+    "source_id": "7qgW9BN405U",
+    "source_url": "https://www.youtube.com/watch?v=7qgW9BN405U",
+    "title": "The Fed is about to do the Unthinkable."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=h1zSmPgH3Eg",
+    "duration_seconds": 1715,
+    "episode_number": 240,
+    "filename": "audio_files/meet-kevin-20261229-h1zSmPgH3Eg.mp3",
+    "guid": "meet-kevin-h1zSmPgH3Eg",
+    "published_timestamp": 1798583714,
+    "source_id": "h1zSmPgH3Eg",
+    "source_url": "https://www.youtube.com/watch?v=h1zSmPgH3Eg",
+    "title": "Nvidia Cheating Scandal JUST got CRAZIER"
   }
 ]

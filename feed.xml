@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Mon, 28 Dec 2026 17:01:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:35:14 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,40 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>Nvidia Cheating Scandal JUST got CRAZIER</title>
+      <itunes:title>Nvidia Cheating Scandal JUST got CRAZIER</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=h1zSmPgH3Eg</description>
+      <link>https://www.youtube.com/watch?v=h1zSmPgH3Eg</link>
+      <pubDate>Tue, 29 Dec 2026 22:35:14 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-h1zSmPgH3Eg</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261229-h1zSmPgH3Eg.mp3"
+        length="20593110"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:28:35</itunes:duration>
+      <itunes:episode>240</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Fed is about to do the Unthinkable.</title>
+      <itunes:title>The Fed is about to do the Unthinkable.</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7qgW9BN405U</description>
+      <link>https://www.youtube.com/watch?v=7qgW9BN405U</link>
+      <pubDate>Tue, 29 Dec 2026 18:10:35 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-7qgW9BN405U</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261229-7qgW9BN405U.mp3"
+        length="11741660"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:16:17</itunes:duration>
+      <itunes:episode>239</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Why Trump JUST Bombed Cuba [Full Details]</title>
       <itunes:title>Why Trump JUST Bombed Cuba [Full Details]</itunes:title>
@@ -449,23 +483,6 @@
       <itunes:author>Meet Kevin</itunes:author>
       <itunes:duration>00:31:19</itunes:duration>
       <itunes:episode>214</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Friday's Major Bank Failure was WORSE than Thought.</title>
-      <itunes:title>Friday's Major Bank Failure was WORSE than Thought.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=nrCgxDSiNLc</description>
-      <link>https://www.youtube.com/watch?v=nrCgxDSiNLc</link>
-      <pubDate>Sun, 29 Nov 2026 22:28:03 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-nrCgxDSiNLc</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261129-nrCgxDSiNLc.mp3"
-        length="17031093"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:23:38</itunes:duration>
-      <itunes:episode>213</itunes:episode>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
