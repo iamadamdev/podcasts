@@ -1,18 +1,6 @@
 [
   {
     "author": "Meet Kevin",
-    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=UCoZt1sCgjA",
-    "duration_seconds": 1515,
-    "episode_number": 215,
-    "filename": "audio_files/meet-kevin-20261201-UCoZt1sCgjA.mp3",
-    "guid": "meet-kevin-UCoZt1sCgjA",
-    "published_timestamp": 1796132556,
-    "source_id": "UCoZt1sCgjA",
-    "source_url": "https://www.youtube.com/watch?v=UCoZt1sCgjA",
-    "title": "The First Domino *JUST* Fell."
-  },
-  {
-    "author": "Meet Kevin",
     "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=RofloZ7-vqM",
     "duration_seconds": 1806,
     "episode_number": 216,
@@ -334,5 +322,17 @@
     "source_id": "9sVUpfdwUEM",
     "source_url": "https://www.youtube.com/watch?v=9sVUpfdwUEM",
     "title": "what the fed JUST did..."
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=7fFLL89v4CU",
+    "duration_seconds": 1431,
+    "episode_number": 243,
+    "filename": "audio_files/meet-kevin-20261231-7fFLL89v4CU.mp3",
+    "guid": "meet-kevin-7fFLL89v4CU",
+    "published_timestamp": 1798681149,
+    "source_id": "7fFLL89v4CU",
+    "source_url": "https://www.youtube.com/watch?v=7fFLL89v4CU",
+    "title": "It's Over | Tesla vs MKBHD."
   }
 ]
