@@ -10,7 +10,7 @@
     <description>Audio editions of selected YouTube videos and original audio briefings.</description>
     <language>en-us</language>
     <copyright>&#xA9; 2026 Adam</copyright>
-    <lastBuildDate>Tue, 29 Dec 2026 22:35:14 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 20:13:10 GMT</lastBuildDate>
     <generator>scripts/update_mk.py</generator>
     <ttl>60</ttl>
 
@@ -27,6 +27,40 @@
     <itunes:category text="Technology" />
     <itunes:image href="https://iamadamdev.github.io/podcasts/cover.png" />
 
+    <item>
+      <title>what the fed JUST did...</title>
+      <itunes:title>what the fed JUST did...</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=9sVUpfdwUEM</description>
+      <link>https://www.youtube.com/watch?v=9sVUpfdwUEM</link>
+      <pubDate>Wed, 30 Dec 2026 20:13:10 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-9sVUpfdwUEM</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261230-9sVUpfdwUEM.mp3"
+        length="16013644"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:22:13</itunes:duration>
+      <itunes:episode>242</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>why the market just tanked</title>
+      <itunes:title>why the market just tanked</itunes:title>
+      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=rQReTCtug0k</description>
+      <link>https://www.youtube.com/watch?v=rQReTCtug0k</link>
+      <pubDate>Wed, 30 Dec 2026 17:32:04 GMT</pubDate>
+      <guid isPermaLink="false">meet-kevin-rQReTCtug0k</guid>
+      <enclosure
+        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261230-rQReTCtug0k.mp3"
+        length="12639496"
+        type="audio/mpeg" />
+      <itunes:author>Meet Kevin</itunes:author>
+      <itunes:duration>00:17:32</itunes:duration>
+      <itunes:episode>241</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nvidia Cheating Scandal JUST got CRAZIER</title>
       <itunes:title>Nvidia Cheating Scandal JUST got CRAZIER</itunes:title>

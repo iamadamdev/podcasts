@@ -310,5 +310,29 @@
     "source_id": "h1zSmPgH3Eg",
     "source_url": "https://www.youtube.com/watch?v=h1zSmPgH3Eg",
     "title": "Nvidia Cheating Scandal JUST got CRAZIER"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=rQReTCtug0k",
+    "duration_seconds": 1052,
+    "episode_number": 241,
+    "filename": "audio_files/meet-kevin-20261230-rQReTCtug0k.mp3",
+    "guid": "meet-kevin-rQReTCtug0k",
+    "published_timestamp": 1798651924,
+    "source_id": "rQReTCtug0k",
+    "source_url": "https://www.youtube.com/watch?v=rQReTCtug0k",
+    "title": "why the market just tanked"
+  },
+  {
+    "author": "Meet Kevin",
+    "description": "Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=9sVUpfdwUEM",
+    "duration_seconds": 1333,
+    "episode_number": 242,
+    "filename": "audio_files/meet-kevin-20261230-9sVUpfdwUEM.mp3",
+    "guid": "meet-kevin-9sVUpfdwUEM",
+    "published_timestamp": 1798661590,
+    "source_id": "9sVUpfdwUEM",
+    "source_url": "https://www.youtube.com/watch?v=9sVUpfdwUEM",
+    "title": "what the fed JUST did..."
   }
 ]
