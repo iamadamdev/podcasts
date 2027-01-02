@@ -520,22 +520,5 @@
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
     </item>
-    <item>
-      <title>Jensen Screwed Us.</title>
-      <itunes:title>Jensen Screwed Us.</itunes:title>
-      <description>Audio edition of Meet Kevin's YouTube video. Original video: https://www.youtube.com/watch?v=RofloZ7-vqM</description>
-      <link>https://www.youtube.com/watch?v=RofloZ7-vqM</link>
-      <pubDate>Wed, 02 Dec 2026 17:55:37 GMT</pubDate>
-      <guid isPermaLink="false">meet-kevin-RofloZ7-vqM</guid>
-      <enclosure
-        url="https://iamadamdev.github.io/podcasts/audio_files/meet-kevin-20261202-RofloZ7-vqM.mp3"
-        length="21680922"
-        type="audio/mpeg" />
-      <itunes:author>Meet Kevin</itunes:author>
-      <itunes:duration>00:30:06</itunes:duration>
-      <itunes:episode>216</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
   </channel>
 </rss>
